@@ -1,0 +1,1 @@
+<span class="lang" aria-label="{{ __('Language') }}">@foreach (config('kingwood.locales') as $code => $label)<a href="{{ route('lang', $code) }}" hreflang="{{ $code }}" class="{{ app()->getLocale() === $code ? 'on' : '' }}">{{ $label }}</a>@endforeach</span>
